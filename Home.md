@@ -1,5 +1,5 @@
 <html><head></head><body><h2>Deep Learning Project Roadmap</h2>
-<h3>Project Overview</h3>
+<h3>VGG-style Architecture implementation</h3>
 <p>A VGG-style deep learning model for image classification, optimized using advanced training strategies including hyperparameter tuning, data augmentation, and evaluation techniques.</p>
 <hr>
 <h3>Phase 1: Initial Setup &amp; Dataset Preparation</h3>
